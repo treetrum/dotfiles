@@ -7,3 +7,7 @@
 # Infra
 
 For context on my homelab, servers, self-hosted services, domains, projects and how they fit together, read the overview in [treetrumco/infra](https://github.com/treetrumco/infra), cloned at `~/Developer/infra/README.md`.
+
+# GitHub Repos
+
+When creating a new GitHub repo, or when working in an existing one that doesn't match, configure it to allow squash merging only, automatically delete head branches after merge, and always suggest updating pull request branches.
